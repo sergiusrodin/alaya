@@ -139,3 +139,13 @@ body{background:#ffffff}.site-header{background:rgba(255,255,255,.975)}.hero,.se
 .page-hero{padding:112px 0 82px}.listing{background:#fbfaf7;padding:92px 0 112px}.prose-page{padding:108px 0 132px}.article-head{padding:105px 0 76px}.article-wrap{padding:88px 0 122px}.related{background:#fbfaf7;padding:82px 0 108px}
 .listing .card,.related .card{min-height:0;padding-top:30px}
 @media(max-width:900px){.hero{min-height:auto}.hero-inner{padding:100px 0 108px}.section{padding:82px 0}.section-intro{grid-template-columns:1fr;gap:10px;margin-bottom:42px}.entry-row{padding:28px 0 30px}.theme-index{margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}.theme-row{padding:29px 0 31px}.contact{padding:82px 0 90px}.page-hero{padding:78px 0 58px}.listing{padding:62px 0 82px}.prose-page{padding:72px 0 96px}.article-head{padding:72px 0 54px}.article-wrap{padding:60px 0 88px}.related{padding:62px 0 82px}}
+
+/* ALAYA — editorial dialogue standard: dialogue-author (Sergey), dialogue-interlocutor (AI). */
+.article-body:has(.dialogue){width:100%;padding-inline:20px;box-sizing:border-box}
+.article-body .dialogue{margin:24px 0;padding:20px 24px;border:0;border-radius:4px;background:transparent;overflow-wrap:break-word}
+.article-body .dialogue-author{background:#f5f3ef}
+.article-body .dialogue-interlocutor{background:#ffffff}
+.article-body .dialogue .speaker{font-size:11px;font-weight:600;letter-spacing:.14em;line-height:1.45;color:#625b50;margin-bottom:12px}
+.article-body .dialogue-interlocutor .speaker{color:#77736c}
+.article-body .dialogue p+p{margin-top:14px}
+@media(max-width:600px){.article-body:has(.dialogue){padding-inline:16px}.article-body .dialogue{padding:16px;margin:18px 0}.article-body .dialogue .speaker{margin-bottom:10px}}
